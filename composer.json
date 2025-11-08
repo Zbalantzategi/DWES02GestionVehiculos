@@ -1,0 +1,9 @@
+{
+    "name": "dwes/gestion-vehiculos",
+    "type": "project",
+    "autoload": {
+        "psr-4": {
+            "App\\": "app/"
+        }
+    }
+}
